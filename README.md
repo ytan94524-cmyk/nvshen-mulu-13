@@ -1,6 +1,6 @@
 # 女女精选合集全集在线观看_女神之家作品目录与最新网址
 
-女神之家论坛整理的作品目录，女女精选合集、鹿鹿大人、Nuoxi女神、esse殿下、欧美双女王、线下系列、舞蹈学院、晨颜女王等 20 个系列全集在线观看，每日更新。最后更新：2026-12-29
+女神之家论坛整理的作品目录，女女精选合集、鹿鹿大人、Nuoxi女神、esse殿下、欧美双女王、线下系列、舞蹈学院、晨颜女王等 20 个系列全集在线观看，每日更新。最后更新：2026-12-30
 
 ## 最新网址导航（打不开先看这里）
 
@@ -9,7 +9,7 @@
 | 女神之家论坛（女主之家） | https://www.nwhom.com?from=gh13 | https://www.wxccd.com?from=gh13 / https://www.deyoudian.com?from=gh13 | https://www.shadjk.com?from=gh13 |
 | 优美之家论坛 | https://www.umhom.net?from=gh13 | https://www.umhom45.com?from=gh13 / https://www.umhom43.com?from=gh13 | https://lekanapp.com?from=gh13 |
 | XL 乐园社区 | https://www.xlhom.net?from=gh13 | https://www.ewx1hom.com?from=gh13 | https://tavunix.com?from=gh13 |
-| 123 美脚 | https://www.123meijiao.com?from=gh13 | https://www.ew123hom.com?from=gh13 | https://pranuvo.com?from=gh13 |
+| 123 美脚 | https://www.123meijiao.com?from=gh13 | https://www.owxplak.com?from=gh13 | https://pranuvo.com?from=gh13 |
 | 思慕短剧 | https://www.simufabu.com?from=gh13 | https://www.ewsimuhom.com?from=gh13 | https://quvelno.com?from=gh13 |
 | 字母社区 | https://www.zmhom.com?from=gh13 | — | https://sumavek.com?from=gh13 |
 
